@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Under Maintenance</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+}
+
+.container{
+max-width:600px;
+padding:40px;
+background:rgba(255,255,255,0.05);
+border-radius:15px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.logo{
+font-size:32px;
+font-weight:600;
+margin-bottom:20px;
+letter-spacing:1px;
+}
+
+h1{
+font-size:36px;
+margin-bottom:15px;
+}
+
+p{
+font-size:16px;
+opacity:0.9;
+line-height:1.6;
+margin-bottom:30px;
+}
+
+.loader{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.loader span{
+width:12px;
+height:12px;
+background:white;
+border-radius:50%;
+animation:blink 1.4s infinite both;
+}
+
+.loader span:nth-child(2){
+animation-delay:0.2s;
+}
+
+.loader span:nth-child(3){
+animation-delay:0.4s;
+}
+
+@keyframes blink{
+0%{opacity:0.2}
+20%{opacity:1}
+100%{opacity:0.2}
+}
+
+.footer{
+margin-top:25px;
+font-size:14px;
+opacity:0.7;
+}
+
+@media(max-width:600px){
+h1{
+font-size:28px;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">⚙️ Maintenance</div>
+
+<h1>Website Under Maintenance</h1>
+
+<p>
+Our website is currently undergoing scheduled maintenance to improve performance and reliability.<br>
+Please come back later. We appreciate your patience.
+</p>
+
+<div class="loader">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<div class="footer">
+© 2026 All Rights Reserved
+</div>
+
+</div>
+
+</body>
+</html>
